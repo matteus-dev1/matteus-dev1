@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Matheus 👋
 
-<!--
-**matteus-dev1/matteus-dev1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work with Python, machine learning and physics simulation, and I'm learning by building real things.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I contribute to [PINNeAPPle](https://github.com/PINNeAPPle-Labs/PINNeAPPle) 🍍, an open-source library for physics and AI.
+
+- **[Crash solver](https://github.com/PINNeAPPle-Labs/PINNeAPPle/pull/4139)**: fixed an instability and the energy accounting, checked against independent references.
+- **[Jinx rocket launch](https://github.com/PINNeAPPle-Labs/PINNeAPPle/pull/4083)**: concept simulation of a 200 kg satellite going to a 500 km orbit, with 3D views and a mission control dashboard.
+- **[Fieldbench on Windows](https://github.com/PINNeAPPle-Labs/PINNeAPPle/pull/4154)**: made the benchmark run on Windows, with isolated model checks (in review).
+
+## Tools
+
+Python · NumPy · pandas · matplotlib · scikit-learn · pytest · Git
+
+## Learning now
+
+Machine learning, physics-informed neural networks (PINNs) and CFD with OpenFOAM.
+
+---
+
+🇧🇷 Pode falar comigo em português também!
