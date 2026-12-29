@@ -1,4 +1,5 @@
 # Hi, I'm Matheus 👋
+I work with Python, machine learning and physics simulation, and I'm learning by building real things.
 
 ## What I'm working on
 
@@ -12,10 +13,10 @@ I contribute to [PINNeAPPle](https://github.com/PINNeAPPle-Labs/PINNeAPPle) 🍍
 - **Fieldbench**: made the benchmark [run on Windows](https://github.com/PINNeAPPle-Labs/PINNeAPPle/pull/4154) and [fixed XGBoost early stopping](https://github.com/PINNeAPPle-Labs/PINNeAPPle/pull/4160).
 - **[Flood simulation with ANUGA](https://github.com/PINNeAPPle-Labs/PINNeAPPle/pull/4170)**: rain and tide over a terrain, with a water balance check (approved, waiting for merge).
 
-## My own project
+## Projects
 
 - **[Climate Digital Twin](https://github.com/matteus-dev1/climate-digital-twin)**: digital twin of an industrial warehouse in Natal, Brazil. It forecasts the next 12 hours, detects anomalies and simulates what-if scenarios.
-
+- **[Water flow and heat transfer](https://github.com/matteus-dev1/escoamento)**: six notebooks on pressure drop, energy balance and the 1D heat equation, checked against exact solutions.
 ## Tools
 
 Python · NumPy · pandas · matplotlib · scikit-learn · pytest · Git
